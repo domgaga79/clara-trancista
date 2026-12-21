@@ -2,3 +2,9 @@
 @media(max-width:1100px){.agenda-layout{grid-template-columns:minmax(0,1fr) 290px;gap:16px}.agenda-day-panel{padding:18px}.agenda-overview{gap:12px}.agenda-stat{padding:18px}.agenda-stat:before{left:18px;right:18px}}
 @media(max-width:900px){.agenda-layout{grid-template-columns:1fr}.agenda-day-panel{margin-top:4px}.agenda-day{min-height:96px}}
 @media(max-width:620px){.admin{padding:25px 5% 50px}.admin>h1{font-size:31px}.admin-view-tabs{gap:6px}.admin-view-tabs a{padding:9px 12px;font-size:13px}.agenda-overview{gap:8px;margin-bottom:24px}.agenda-stat{padding:14px 10px}.agenda-stat:before{left:10px;right:10px}.agenda-stat>span{font-size:11px;line-height:1.4}.agenda-stat strong{font-size:30px}.agenda-stat small{font-size:10px;line-height:1.4}.agenda-toolbar{align-items:flex-end;gap:8px}.agenda-toolbar h2{font-size:25px}.agenda-toolbar .eyebrow{font-size:10px}.agenda-toolbar nav{gap:5px}.agenda-toolbar .agenda-nav-button{padding:8px 11px;min-height:38px}.agenda-controls{gap:14px}.agenda-filters{gap:5px}.agenda-filters a{padding:6px 9px;font-size:12px}.agenda-jump{width:100%;gap:7px}.admin .agenda-jump input{flex:1;min-width:0;width:auto}.agenda-weekdays span{font-size:10px}.agenda-day{min-height:72px;padding:7px 4px}.agenda-day-number{min-width:22px;height:22px;font-size:12px}.agenda-day-preview{display:none}.agenda-day-counts{gap:4px}.agenda-count{font-size:10px;gap:2px}.agenda-count i{width:4px;height:4px}.agenda-day-panel{padding:18px}.agenda-hint{line-height:1.5}}
+
+/* BACURI-SCROLLBAR-V1 */
+@media screen {
+ html { overflow-y: scroll; }
+ @supports (scrollbar-gutter: stable) { html { overflow-y: auto; scrollbar-gutter: stable; } }
+}
