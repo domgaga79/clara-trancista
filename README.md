@@ -32,3 +32,26 @@ Para avaliar o projeto localmente, utilize um servidor compatível com a tecnolo
 ## Validação automatizada
 
 O [workflow PHP lint](.github/workflows/php-lint.yml) verifica apenas a sintaxe PHP dos arquivos versionados com PHP 8.4. Não executa a aplicação, não acessa banco e não realiza deploy. Não comprova compatibilidade de runtime, instalação completa ou funcionamento das integrações.
+
+
+<!-- BACURI-COPYRIGHT-BEGIN -->
+
+## Direitos autorais e licenciamento
+
+**Copyright (c) 2026 Bacuri Digital - Iuri Abreu Garcia.**
+
+Todos os direitos reservados sobre o codigo
+proprietario de titularidade de seus autores.
+
+O uso comercial do codigo proprietario depende
+de autorizacao expressa ou licenciamento.
+
+Consulte [Direitos autorais](COPYRIGHT.md).
+
+Licencas de terceiros e direitos anteriormente
+concedidos permanecem respeitados.
+
+**Contratacao e demonstracoes:**
+https://bacuridigital.com
+
+<!-- BACURI-COPYRIGHT-END -->
